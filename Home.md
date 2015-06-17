@@ -36,6 +36,12 @@ And then
 
 `rosrun world_model_consistency_check accumulatepointcloud2file input:=/camera/depth_registered/points _filename:=~/bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
 
+Now we can define regions in the space and mark them as free or occupied (logistic model editor), while viewing a representation of the complete scenario
+
+* Run the logistic boxes editor
+
+`roslaunch interactive_region_definition define_regions.launch model_pcd:=bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
+
 
 # Running using multiple configurations and robots
 
