@@ -23,6 +23,7 @@ Camera point clouds coming from a bag file, as well as transforms from map to la
 `roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/stamina_jarvis_run2.bag`
 
 2. Now launch the visualization of the compare_octrees demo:
+
 `roslaunch world_model_consistency_check compare_model.launch `
 
 3. The next step is to launch the fake tf publisher, in order to connect the camera_link to the base_laser_navigation_link. This step closes the tf tree, connecting the decoupled nodes.
