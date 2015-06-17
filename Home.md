@@ -12,9 +12,8 @@ Run from a local computer:
 
 # Running using multiple configurations and robots
 
-## Jarvis with asus on the side
+## Jarvis with asus on the side - Offline using a bag file
 
-### Offline
 Model given by logistic boxes
 
 Camera point clouds coming from a bag file, as well as transforms from map to laser. Check [here](https://github.com/miguelriemoliveira/octomap_tools/blob/master/docs/frames_bag_file.pdf) for an example of how the tf tree should look like. Note that the tf tree is disconnected. After running step 3. bellow, a static transform publisher will closes the tf tree.
