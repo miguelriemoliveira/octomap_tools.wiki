@@ -16,13 +16,17 @@ Run from a local computer:
 
 ## Creating a Model of the scenario using the logistic regions
 
-* Create a bag file with multiple camera views of the scenario
+* Create a bag file with multiple camera views of the scenario. This saves the bag file to /tmp/auto.bag.
 
 `roslaunch world_model_consistency_check record.launch`
 
+* Rename the bag file (as ~/bagfiles/stamina/stamina_jarvis_run1.bag)
+
+mv /tmp/auto.bag ~/bagfiles/stamina/stamina_jarvis_run1.bag
+
+** Accumulate all point clouds in the bag file in a single pcd file
 
 
-Assume we have bag file as: 
 
 
 # Running using multiple configurations and robots
