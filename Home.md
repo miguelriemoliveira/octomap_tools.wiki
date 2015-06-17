@@ -19,10 +19,10 @@ Model given by logistic boxes
 
 Camera point clouds coming from a bag file, as well as transforms from map to laser. Check [here](https://github.com/miguelriemoliveira/octomap_tools/blob/master/docs/frames_bag_file.pdf) for an example of how the tf tree should look like.
 
-Run the bag file:
+1. Run the bag file:
 `roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/stamina_jarvis_run2.bag`
 
-Now launch the visualization of the compare_octrees demo:
+2. Now launch the visualization of the compare_octrees demo:
 
 `roslaunch world_model_consistency_check compare_model.launch `
 
