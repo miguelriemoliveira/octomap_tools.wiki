@@ -24,7 +24,15 @@ Run from a local computer:
 
 mv /tmp/auto.bag ~/bagfiles/stamina/stamina_jarvis_run1.bag
 
-** Accumulate all point clouds in the bag file in a single pcd file
+In order to accumulate all point clouds in a pcd file, first 
+
+* Playback the bag file
+
+`roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/stamina_jarvis_run1.bag`
+
+And then 
+
+* Accumulate all point clouds in the bag file in a single pcd file
 
 
 
