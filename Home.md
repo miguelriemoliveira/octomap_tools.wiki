@@ -23,13 +23,13 @@ Camera point clouds coming from a bag file, as well as transforms from map to la
 
 `roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/stamina_jarvis_run2.bag`
 
-1. Now launch the visualization of the model check with regions demo:
+2. Now launch the visualization of the model check with regions demo:
 
 
 `roslaunch ur5_with_asus_bringup model_check_with_regions_visualize.launch`
 
 
-1. Launch the model check with regions demo
+3. Launch the model check with regions demo
 
 
 `roslaunch ur5_with_asus_bringup model_check_with_regions.launch model_pcd:=bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
