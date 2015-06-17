@@ -42,6 +42,9 @@ Now we can define regions in the space and mark them as free or occupied (logist
 
 `roslaunch interactive_region_definition define_regions.launch model_pcd:=bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
 
+You should see something like this
+
+![Example of the logistic boxes editor](https://github.com/miguelriemoliveira/octomap_tools/blob/master/docs/region_definition.png)
 
 # Running using multiple configurations and robots
 
