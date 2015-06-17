@@ -34,7 +34,7 @@ And then
 
 * Accumulate all point clouds in the bag file in a single pcd file
 
-
+`rosrun world_model_consistency_check accumulatepointcloud2file input:=/camera/depth_registered/points _filename:=~/bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
 
 
 # Running using multiple configurations and robots
