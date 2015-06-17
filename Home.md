@@ -19,6 +19,6 @@ Model given by logistic boxes
 
 Camera point clouds coming from a bag file, as well as transforms from map to laser
 
-``roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/stamina_jarvis_run2.bag
+ ``roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/stamina_jarvis_run2.bag
 
 [here](https://github.com/miguelriemoliveira/octomap_tools/wiki/Run-Stamina-Change-Detection-using-logistic-boxes-model)
