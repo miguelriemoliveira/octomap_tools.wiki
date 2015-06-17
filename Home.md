@@ -10,6 +10,14 @@ Run from a local computer:
 
 ``scp user@jarvis:PATH_TO_FILE_JARVIS PATH_TO_FILE_LOCAL``
 
+# Creating Models of the Scenario
+
+## Creating a Model of the scenario using the octomap
+
+## Creating a Model of the scenario using the logistic regions
+
+
+
 # Running using multiple configurations and robots
 
 ## Jarvis with asus on the side - Offline using a bag file
