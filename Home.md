@@ -26,3 +26,5 @@ Now launch the visualization of the compare_octrees demo:
 
 `roslaunch world_model_consistency_check compare_model.launch `
 
+The next step is to launch the fake tf publisher, in order to 
+
