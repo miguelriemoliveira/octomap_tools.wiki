@@ -26,5 +26,7 @@ Now launch the visualization of the compare_octrees demo:
 
 `roslaunch world_model_consistency_check compare_model.launch `
 
-The next step is to launch the fake tf publisher, in order to 
+The next step is to launch the fake tf publisher, in order to connect the camera_link to the base_laser_navigation_link. This step closes the tf tree, connecting the decoupled nodes.
+
+ 
 
