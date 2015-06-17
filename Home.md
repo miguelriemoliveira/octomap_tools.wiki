@@ -22,4 +22,7 @@ Camera point clouds coming from a bag file, as well as transforms from map to la
 Run the bag file:
 `roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/stamina_jarvis_run2.bag`
 
-[here](https://github.com/miguelriemoliveira/octomap_tools/wiki/Run-Stamina-Change-Detection-using-logistic-boxes-model)
+Now launch the visualization of the compare_octrees demo:
+
+`roslaunch world_model_consistency_check compare_model.launch `
+
