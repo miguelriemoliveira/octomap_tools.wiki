@@ -19,17 +19,17 @@ Model given by logistic boxes
 
 Camera point clouds coming from a bag file, as well as transforms from map to laser. Check [here](https://github.com/miguelriemoliveira/octomap_tools/blob/master/docs/frames_bag_file.pdf) for an example of how the tf tree should look like. Note that the tf tree is disconnected. After running step 3. bellow, a static transform publisher will closes the tf tree.
 
-1. Run the bag file:
+* Run the bag file:
 
 `roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/stamina_jarvis_run2.bag`
 
-2. Now launch the visualization of the model check with regions demo:
+* Now launch the visualization of the model check with regions demo:
 
 
 `roslaunch ur5_with_asus_bringup model_check_with_regions_visualize.launch`
 
 
-3. Launch the model check with regions demo
+* Launch the model check with regions demo
 
 
 `roslaunch ur5_with_asus_bringup model_check_with_regions.launch model_pcd:=bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
