@@ -16,6 +16,13 @@ Run from a local computer:
 
 ## Creating a Model of the scenario using the logistic regions
 
+* Create a bag file with multiple camera views of the scenario
+
+`roslaunch world_model_consistency_check record.launch`
+
+
+
+Assume we have bag file as: 
 
 
 # Running using multiple configurations and robots
