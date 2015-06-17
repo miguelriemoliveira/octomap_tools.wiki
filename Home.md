@@ -29,5 +29,4 @@ Camera point clouds coming from a bag file, as well as transforms from map to la
 
 3. The next step is to launch the fake tf publisher, in order to connect the camera_link to the base_laser_navigation_link. This step closes the tf tree, connecting the decoupled nodes.
 
-`roslaunch ur5_with_asus_calibration publish_false_tf_jarvis.launch` 
 
