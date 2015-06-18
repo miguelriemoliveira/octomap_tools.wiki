@@ -28,12 +28,13 @@ Start moving the robot around either using the automatic mode or in manual mode.
 
 `roslaunch world_model_consistency_check record.launch`
 
-How to copy files:
+When you are done recording press ctrl-c in the terminal. The script creates a bag file named /tmp/auto.bag. Rename the bag file (as ~/bagfiles/stamina/stamina_jarvis_run1.bag)
 
-Run from a local computer:
+`mv /tmp/auto.bag ~/bagfiles/stamina/stamina_jarvis_run1.bag`
 
+Copy files from jarvis to local computer (run in a local terminal):
 
-``scp user@jarvis:PATH_TO_FILE_JARVIS PATH_TO_FILE_LOCAL``
+`scp user@jarvis:PATH_TO_FILE_JARVIS PATH_TO_FILE_LOCAL`
 
 # Creating Models of the Scenario
 
@@ -41,15 +42,9 @@ Run from a local computer:
 
 ## Creating a Model of the scenario using the logistic regions
 
-* Create a bag file with multiple camera views of the scenario. This saves the bag file to /tmp/auto.bag.
+We assume there is a bagfile which contains multiple views of a camera. 
 
-`roslaunch world_model_consistency_check record.launch`
 
-Note: if you are using Jarvis, this command must be executed in an ssh shell. See [above](https://github.com/miguelriemoliveira/octomap_tools/wiki#recording-a-bag-file-with-jarvis) how to recrd a bag file in Jarvis.
-
-* Rename the bag file (as ~/bagfiles/stamina/stamina_jarvis_run1.bag)
-
-mv /tmp/auto.bag ~/bagfiles/stamina/stamina_jarvis_run1.bag
 
 In order to accumulate all point clouds in a pcd file, first 
 
