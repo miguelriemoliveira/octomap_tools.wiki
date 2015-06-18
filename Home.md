@@ -6,6 +6,27 @@ Currently, the octomap tools support two different robots, jarvis and UR5.
 
 ## Recording a bag file with jarvis
 
+The robot jarvis has ip 172.16.7.1 . If you want to use the _jarvis_ name instead of the ip add the following to you /ect/hosts file
+
+172.16.7.1  jarvis
+
+Now you can ssh to jarvis
+
+ssh user@jarvis
+
+Launch the camera driver
+
+`roslaunch ur5_with_asus_calibration openni.launch publish_tf:=true`
+
+The jarvis ros drivers should be launched automatically. We just need to start them using the following command:
+
+`rosservice call /decision/play`
+
+After that there should be a tf tree that looks like [this](https://github.com/miguelriemoliveira/octomap_tools/blob/master/docs/frames_bag_file.pdf) .
+
+Start moving the robot around either using the automatic mode or in manual mode. Then, record data by running
+
+`roslaunch world_model_consistency_check record.launch`
 
 How to copy files:
 
