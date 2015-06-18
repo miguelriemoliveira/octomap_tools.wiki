@@ -42,9 +42,7 @@ Copy files from jarvis to local computer (run in a local terminal):
 
 ## Creating a Model of the scenario using the logistic regions
 
-We assume there is a bagfile which contains multiple views of a camera. 
-
-
+We assume there is a bagfile which contains multiple views of a camera at bagfiles/stamina/stamina_jarvis_run1.bag
 
 In order to accumulate all point clouds in a pcd file, first 
 
