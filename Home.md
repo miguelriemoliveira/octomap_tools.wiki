@@ -24,7 +24,7 @@ The jarvis ros drivers should be launched automatically. We just need to start t
 
 After that there should be a tf tree that looks like [this](https://github.com/miguelriemoliveira/octomap_tools/blob/master/docs/frames_bag_file.pdf) .
 
-Start moving the robot around either using the automatic mode or in manual mode. Then, record data by running
+Start moving the robot around either using the automatic mode or in manual mode. Then, **record data by running**
 
 `roslaunch world_model_consistency_check record.launch`
 
