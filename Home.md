@@ -31,11 +31,30 @@ Start moving the robot around either using the automatic mode or in manual mode.
 
 `roslaunch world_model_consistency_check record.launch`
 
-When you are done recording press ctrl-c in the terminal. The script creates a bag file named /tmp/auto.bag. Rename the bag file (as ~/bagfiles/stamina/stamina_jarvis_run1.bag)
+When you are done recording press ctrl-c in the terminal. The script creates a bag file named /tmp/auto.bag.
+
+Check if the bag file is ok
+
+rosbag info /tmp/auto.bag
+
+Should have some hundred megabytes recorded. 
+Also, check if there is not a gap without messages in the bag file.
+
+`ssh user@jarvis -X`
+
+and then
+
+`rosrun rqt_bag rqt_bag /tmp/auto.bag`
+
+You should see something like this:
+
+![Example the visualization of a bag file recorded from jarvis](https://github.com/miguelriemoliveira/octomap_tools/blob/master/docs/rqt_bag_example.png)
+
+If everything looks ok, rename the bag file (as ~/bagfiles/stamina/stamina_jarvis_run1.bag)
 
 `mv /tmp/auto.bag ~/bagfiles/stamina/stamina_jarvis_run1.bag`
 
-Copy files from jarvis to local computer (run in a local terminal):
+And copy the bagfile from jarvis to local computer (run in a local terminal):
 
 `scp user@jarvis:PATH_TO_FILE_JARVIS PATH_TO_FILE_LOCAL`
 
