@@ -58,6 +58,10 @@ And copy the bagfile from jarvis to local computer (run in a local terminal):
 
 `scp user@jarvis:PATH_TO_FILE_JARVIS PATH_TO_FILE_LOCAL`
 
+e.g. 
+
+`scp user@jarvis:~/stamina_jarvis_run1.bag ~/bagfiles/stamina/stamina_jarvis_run1.bag`
+
 # Creating Models of the Scenario
 
 ## Creating a Model of the scenario using the octomap
