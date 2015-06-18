@@ -20,6 +20,8 @@ Run from a local computer:
 
 `roslaunch world_model_consistency_check record.launch`
 
+Note: if you are using Jarvis, this command must be executed in an ssh shell. See above how to recrd a bag file in Jarvis.
+
 * Rename the bag file (as ~/bagfiles/stamina/stamina_jarvis_run1.bag)
 
 mv /tmp/auto.bag ~/bagfiles/stamina/stamina_jarvis_run1.bag
