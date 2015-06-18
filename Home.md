@@ -80,7 +80,7 @@ And then
 
 * Accumulate all point clouds in the bag file in a single pcd file
 
-`rosrun world_model_consistency_check accumulatepointcloud2file input:=/camera/depth_registered/points _filename:=~/bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
+`rosrun world_model_consistency_check accumulatepointcloud2file input:=/camera/depth_registered/points _filename:=bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
 
 Now we can define regions in the space and mark them as free or occupied (logistic model editor), while viewing a representation of the complete scenario
 
