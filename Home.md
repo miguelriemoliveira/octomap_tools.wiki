@@ -76,6 +76,10 @@ In order to accumulate all point clouds in a pcd file, first
 
 `roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/stamina_jarvis_run1.bag`
 
+* And launch the publisher of the remaining tfs
+
+`roslaunch ur5_with_asus_calibration publish_false_tf_jarvis.launch`
+
 And then 
 
 * Accumulate all point clouds in the bag file in a single pcd file
