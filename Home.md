@@ -66,7 +66,7 @@ You should see something like this
 
 ![Example of the logistic boxes editor](https://github.com/miguelriemoliveira/octomap_tools/blob/master/docs/region_definition.png)
 
-# How to use
+# Comparing data with recorded model
 
 ## Jarvis with asus on the side - Offline using a bag file
 
