@@ -1,7 +1,11 @@
 Welcome to the octomap_tools wiki!
 
+# Robots
 
-Robot Jarvis:
+Currently, the octomap tools support two different robots, jarvis and UR5.
+
+## Recording a bag file with jarvis
+
 
 How to copy files:
 
