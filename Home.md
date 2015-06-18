@@ -46,7 +46,7 @@ You should see something like this
 
 ![Example of the logistic boxes editor](https://github.com/miguelriemoliveira/octomap_tools/blob/master/docs/region_definition.png)
 
-# Running using multiple configurations and robots
+# How to use
 
 ## Jarvis with asus on the side - Offline using a bag file
 
