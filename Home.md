@@ -38,7 +38,7 @@ Check if the bag file is ok
 rosbag info /tmp/auto.bag
 
 Should have some hundred megabytes recorded. 
-Also, check if there is not a gap without messages in the bag file.
+Also, check if there is not a gap without messages in the bag file (sometimes happens if you are filling the hard drive cache).
 
 `ssh user@jarvis -X`
 
