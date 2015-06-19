@@ -1,5 +1,15 @@
 Welcome to the octomap_tools wiki!
 
+# Creating an octree from a bag file
+
+`roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/scene01/raw.bag `
+
+`roslaunch point_cloud_spatial_filter bringup.launch`
+
+`roslaunch world_model_consistency_check octomap_server.launch frame_id:=/world point_cloud_in:=/point_cloud_filter/points`
+
+`rosrun world_model_consistency_check octomap_msg2file _input:=/octomap_full`
+
 # Robots
 
 Currently, the octomap tools support two different robots, jarvis and UR5.
