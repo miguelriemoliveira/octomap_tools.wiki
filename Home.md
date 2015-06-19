@@ -6,6 +6,19 @@ Currently, the octomap tools support two different robots, jarvis and UR5.
 
 ## Recording a bag file with the UR5 with asus
 
+Must launch the ur5 robot drivers launch file
+
+`roslaunch ur5_with_asus_bringup ur5_with_asus_bringup.launch`
+
+You can also visualize the point cloud and the robot by launching rviz
+
+Then, to record a bag file, run 
+
+`roslaunch world_model_consistency_check record.launc`
+
+I
+
+
 
 ## Recording a bag file with jarvis
 
