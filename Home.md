@@ -8,6 +8,8 @@ Welcome to the octomap_tools wiki!
 
 `roslaunch world_model_consistency_check octomap_server.launch frame_id:=/world point_cloud_in:=/point_cloud_filter/points`
 
+At the end of the bag file the octree can be recorded by running
+
 `rosrun world_model_consistency_check octomap_msg2file _input:=/octomap_full`
 
 # Robots
