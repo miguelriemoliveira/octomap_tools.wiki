@@ -147,3 +147,11 @@ and a bag file of the robot moving around the scenario given as _bagfiles/stamin
 
 
 `roslaunch ur5_with_asus_bringup model_check_with_regions.launch model_pcd:=bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
+
+## UR5 with asus tests for ROS curve
+
+`roslaunch ur5_with_asus_bringup model_check_using_octrees.launch model:=scene01 target:=scene02`
+
+and 
+
+`roslaunch ur5_with_asus_bringup model_check_visualize.launch`
