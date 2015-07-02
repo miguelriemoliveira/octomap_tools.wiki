@@ -1,5 +1,25 @@
 Welcome to the octomap_tools wiki!
 
+# Editing using cloud compare
+
+Several steps are required 
+
+`pcl_pcd2ply input.pcd output.ply`
+
+Use cloud compare to edit output.ply, then save as output_edited.ply
+
+Then load output_edited.ply using meshlab
+
+and export mesh as ply (check out option binary), save to output_edited_meshlab.ply
+
+Finally, convert back to pcd
+
+`pcl_ply2pcd output_edited_meshlab.ply output_edited_meshlab.pcd`
+
+and see the pcd file 
+
+`pcl_viewer output_edited_meshlab.pcd`
+
 # Creating an octree from a bag file
 
 `roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/scene01/raw.bag `
