@@ -10,7 +10,7 @@ Use cloud compare to edit output.ply, then save as output_edited.ply
 
 Then load output_edited.ply using meshlab
 
-and export mesh as ply (check out option binary), save to output_edited_meshlab.ply
+and export mesh as ply (check option binary to save space), save to output_edited_meshlab.ply
 
 Finally, convert back to pcd
 
