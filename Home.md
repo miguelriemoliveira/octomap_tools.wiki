@@ -18,7 +18,7 @@ Finally, convert back to pcd
 
 and see the pcd file 
 
-`pcl_viewer output_edited_meshlab.pcd`
+`pcl_viewer output_edited_meshlab.pcd -bc 1,1,1`
 
 # Creating an octree from a bag file
 
