@@ -137,7 +137,7 @@ Now we can define regions in the space and mark them as free or occupied (logist
 
 * Run the logistic boxes editor
 
-`roslaunch interactive_region_definition define_regions.launch model_pcd:=bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
+`roslaunch interactive_region_definition define_regions.launch model_pcd:=bagfiles/stamina/jarvis/lab/scene01/accumulated_edited.pcd`
 
 You should see something like this
 
