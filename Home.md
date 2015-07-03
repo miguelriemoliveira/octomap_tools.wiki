@@ -119,7 +119,7 @@ In order to accumulate all point clouds in a pcd file, first
 
 * Playback the bag file
 
-`roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/stamina_jarvis_run1.bag`
+`roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/jarvis/lab/scene01/raw.bag`
 
 * And launch the publisher of the remaining tfs
 
