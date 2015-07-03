@@ -111,9 +111,9 @@ e.g.
 
 ## Creating a Model of the scenario using the octomap
 
-## Creating a Model of the scenario using the logistic regions
+## Creating a Accumulated Point Cloud of the Model
 
-We assume there is a bagfile which contains multiple views of a camera at _bagfiles/stamina/stamina_jarvis_run1.bag_
+We assume there is a bagfile which contains multiple views of a camera at _bagfiles/stamina/jarvis/lab/scene01/raw.bag_
 
 In order to accumulate all point clouds in a pcd file, first 
 
@@ -129,7 +129,9 @@ And then
 
 * Accumulate all point clouds in the bag file in a single pcd file
 
-`rosrun world_model_consistency_check accumulatepointcloud2file input:=/camera/depth_registered/points _filename:=bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
+`rosrun world_model_consistency_check accumulatepointcloud2file input:=/camera/depth_registered/points _filename:=bagfiles/stamina/jarvis/lab/scene01/accumulated.pcd`
+
+## Creating a Model of the scenario using the logistic regions
 
 Now we can define regions in the space and mark them as free or occupied (logistic model editor), while viewing a representation of the complete scenario
 
