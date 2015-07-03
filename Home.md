@@ -168,7 +168,7 @@ and a bag file of the robot moving around the scenario given as _bagfiles/stamin
 * Launch the model check with regions demo
 
 
-`roslaunch ur5_with_asus_bringup model_check_with_regions.launch model_pcd:=bagfiles/stamina/jarvis/lab/scene01/accumulated_edited_downsample.pcd`
+`roslaunch ur5_with_asus_bringup model_check_with_regions.launch model_pcd:=bagfiles/stamina/jarvis/lab/scene01/accumulated_edited_downsampled.pcd`
 
 ## UR5 with asus tests for ROS curve
 
