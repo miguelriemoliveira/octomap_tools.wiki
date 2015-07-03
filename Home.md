@@ -157,7 +157,7 @@ and a bag file of the robot moving around the scenario given as _bagfiles/stamin
 
 * Run the bag file:
 
-`roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/stamina_jarvis_run2.bag`
+`roslaunch world_model_consistency_check playback.launch BAG_NAME:=bagfiles/stamina/jarvis/lab/scene02/raw.bag`
 
 * Now launch the visualization of the model check with regions demo:
 
@@ -168,7 +168,7 @@ and a bag file of the robot moving around the scenario given as _bagfiles/stamin
 * Launch the model check with regions demo
 
 
-`roslaunch ur5_with_asus_bringup model_check_with_regions.launch model_pcd:=bagfiles/stamina/stamina_jarvis_run1_accumulated.pcd`
+`roslaunch ur5_with_asus_bringup model_check_with_regions.launch model_pcd:=bagfiles/stamina/jarvis/lab/scene01/accumulated_edited_downsample.pcd`
 
 ## UR5 with asus tests for ROS curve
 
